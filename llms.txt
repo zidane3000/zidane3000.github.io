@@ -1,0 +1,43 @@
+# Zidane Benlamlih
+
+Ingénieur full stack à Montpellier, spécialisé en Java, Quarkus et Spring Boot. Découvrez mes projets et mon parcours chez Kereval.
+
+## À propos
+
+Formation — ISTIC · Université Rennes 1 — Après ma licence en informatique en 2023, j’ai obtenu mon master en ingénierie logicielle en 2025. J’ai effectué ma dernière année en alternance chez Kereval.
+
+Ce qui m’intéresse — Ingénierie logicielle — J’aime comprendre comment fonctionne un logiciel existant avant de le faire évoluer. En dehors du code, je partage mon temps entre le volley, la cuisine et les jeux de société.
+
+## Expériences
+
+Kereval · Alternance — Sept. 2024 – août 2025 · Rennes — J’ai intégré Gazelle v2 au validateur HL7v2 et adapté son API REST. En chargeant les ressources JSON au démarrage, j’ai supprimé le besoin d’accéder à PostgreSQL pendant la validation.
+
+Kereval · Stage — Avr. – août 2024 · Rennes — J’ai porté le validateur de Java 7 et JBoss vers Java 21 et Quarkus, remplacé SOAP par REST et écrit les tests de non-régression.
+
+Présidence My. Smaïl · Stage — Avr. – juin 2022 · Meknès — J’ai recueilli les besoins des utilisateurs, conçu un environnement numérique de travail et développé ses interfaces et son serveur.
+
+Délégation du ministère de la Santé · Stage — Avr. – juin 2021 · Meknès — J’ai développé des interfaces adaptées aux mobiles et mis en place le traitement des données utilisateurs côté serveur.
+
+## Projets
+
+HL7v2 Validator — Interopérabilité en santé · Kereval — Pour faciliter la création de nouveaux services de validation, j’ai conçu un archétype Maven qui génère leur structure, leur configuration, leurs routes REST et leurs tests.
+
+SkillStack — Planification d’équipe — Lors du hackathon de l’ISTIC, notre équipe a créé un outil de planification. J’ai développé la recherche de profils par compétences, expérience et disponibilité dans l’API Java.
+
+YourDoctor — Application Android — L’application permet d’explorer 67 fiches de cabinets à Meknès dans 17 spécialités. La carte fonctionne même si l’utilisateur refuse de partager sa position.
+
+## Compétences
+
+Java, Spring Boot, PHP, Python
+
+JavaScript, React, Next.js
+
+PostgreSQL, MySQL, Oracle
+
+Docker, GitLab, Maven, JUnit, SonarQube
+
+zidan.benlamlih@gmail.com
+
+https://github.com/zidane3000
+
+https://www.linkedin.com/in/zidane-ben-lamlih-11a381235
