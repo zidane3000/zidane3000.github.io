@@ -22,7 +22,7 @@ Délégation du ministère de la Santé · Stage — Avr. – juin 2021 · Mekn�
 
 HL7v2 Validator — Interopérabilité en santé · Kereval — Pour faciliter la création de nouveaux services de validation, j’ai conçu un archétype Maven qui génère leur structure, leur configuration, leurs routes REST et leurs tests.
 
-SkillStack — Planification d’équipe — Lors du hackathon de l’ISTIC, notre équipe a créé un outil de planification. J’ai développé la recherche de profils par compétences, expérience et disponibilité dans l’API Java.
+SkillStack — Planification d’équipe — Lors du hackathon de l’ISTIC, j’ai contribué au backend de SkillStack en développant la recherche dans l’API de gestion des profils. La démo montre comment le filtre par compétence actualise le nombre de profils.
 
 YourDoctor — Application Android — L’application permet d’explorer 67 fiches de cabinets à Meknès dans 17 spécialités. La carte fonctionne même si l’utilisateur refuse de partager sa position.
 
